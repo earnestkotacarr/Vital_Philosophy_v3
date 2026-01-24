@@ -15,21 +15,27 @@ This paper develops a philosophy of play grounded in the concept of *vitality*--
 
 Throughout this paper, vitality is characterized as the *balanced coupling* between an agent and its world. This coupling has two faces, which we introduce here in intuitive terms before their later formalization:
 
-- **Controllability** (the ability to *affect*): the degree to which the agent's actions make a difference in the world---the sense that "what I do matters," that I leave a mark, that my choices shape what happens next.
-- **Sensitivity** (the ability to *be affected*): the degree to which the world's structure shapes the agent's behavior---the sense that "the world gets through to me," that I am responsive, open, and genuinely influenced by what I encounter.
+- **Controllability**---or *empowerment* (the ability to *affect*): the degree to which the agent's actions make a difference in the world---the sense that "what I do matters," that I leave a mark, that my choices shape what happens next. Formally, this is the directed information flow from actions to observations.
+- **Sensitivity**---or *plasticity* (the ability to *be affected*): the degree to which the world's structure shapes the agent's behavior---the sense that "the world gets through to me," that I am responsive, open, and genuinely influenced by what I encounter. Formally, this is the directed information flow from observations to actions.
 
-A vital organism is one that is both highly controllable over its environment and highly sensitive to it. Neither alone suffices. Pure controllability without sensitivity is the rigid automaton---powerful but brittle, imposing its pattern on a world it cannot hear. Pure sensitivity without controllability is the helpless puppet---responsive but impotent, shaped by forces it cannot influence. Vitality is the dynamic equilibrium of both: the living, breathing coupling in which the agent affects and is affected, controls and is surprised, shapes and is shaped.
+A vital organism is one that is both highly empowered and highly plastic---both controllable over its environment and sensitive to it. Neither alone suffices. Pure controllability without sensitivity is the rigid automaton---powerful but brittle, imposing its pattern on a world it cannot hear. Pure sensitivity without controllability is the helpless puppet---responsive but impotent, shaped by forces it cannot influence. Vitality is the dynamic equilibrium of both: the living, breathing coupling in which the agent affects and is affected, controls and is surprised, shapes and is shaped.
 
-These two capacities will later be formalized as *empowerment* (directed information from actions to observations) and *plasticity* (directed information from observations to actions). They map onto Schiller's Formtrieb and Stofftrieb, Piaget's assimilation and accommodation, and the everyday phenomenology of play: the felt sense of being both *in charge* and *in over your head*---potent and responsive at once.
+These two capacities map onto Schiller's Formtrieb and Stofftrieb, Piaget's assimilation and accommodation, and the everyday phenomenology of play: the felt sense of being both *in charge* and *in over your head*---potent and responsive at once.
 
 ---
 
 ## I. The Cosmic Child
 
+### 1.1 Heraclitus and the Playing Child
+
 > *"The world is a child playing, moving pieces in a game. Kingship belongs to the child."*
 > ---Heraclitus, Fragment 52
 
-### 1.1 Nietzsche and the Innocence of Becoming
+Before all subsequent philosophy of play, Heraclitus placed the playing child at the heart of cosmic governance. Fragment 52 does not say that the world is *like* a child playing; it says the world *is* a child playing. The deepest principle of reality is not logos as rational order, not ananke as iron necessity, but *paidia*---the free, self-delighting activity of a child arranging and rearranging the world for the sheer joy of arrangement.
+
+This establishes our first philosophical thesis: **play is not a human activity within the world; play is the activity of the world itself.** The cosmic child precedes and grounds all subsequent categories---survival, adaptation, competition, selection. These are constraints on play, not its origin.
+
+### 1.2 Nietzsche and the Innocence of Becoming
 
 In *Thus Spoke Zarathustra*, Nietzsche describes three metamorphoses of the spirit: from camel to lion to child. The camel bears the weight of duty and inherited value; the lion destroys the old tablets, saying "I will" against the "Thou shalt" of tradition. But neither the camel's endurance nor the lion's negation creates. Only the child creates, and the child creates through play.
 
@@ -40,7 +46,15 @@ This is not merely poetic decoration. Nietzsche is making a claim about the stru
 
 The Dionysian principle, which Nietzsche identifies as the primordial creative force, is precisely this: life as self-overcoming, self-amplifying, self-delighting activity. The will to power, properly understood, is not a will to domination but a will to *overflow*---the creative excess that characterizes living systems at their most vital. Survival is merely the floor; the will to power is the ceiling and beyond.
 
-### 1.2 Goethe and the Urpflanze
+### 1.3 Tillich: The Courage to Be as Vitality
+
+Paul Tillich's *The Courage to Be* (1952) provides the existential-ontological ground for our concept of vitality. Tillich defines vitality not as mere biological life-force but as the *power of being to affirm itself* despite the threefold threat of nonbeing: the anxiety of death (ontic), the anxiety of meaninglessness (spiritual), and the anxiety of condemnation (moral). Courage, on Tillich's account, is not a virtue alongside others; it is the *act of vitality itself*---the self-affirmation of being in the face of what threatens to negate it.
+
+Crucially, Tillich insists on the unity of vitality and intentionality: "Vitality is not something opposite to or beside intentionality; it is the power which keeps all content in itself alive." One cannot have vital power without direction, nor meaningful direction without vital power. And in his most compressed formulation: "Vitality is the power of creating beyond oneself without losing oneself." The resonance with our framework is immediate: "power" is already Tillich's word for what vitality provides, and the dual gesture of his formula---*creating beyond oneself* (the outward reach of agency) *without losing oneself* (the coherence that receptivity maintains)---captures the balanced coupling that our formal treatment will later articulate as the harmonic mean of empowerment and plasticity. Neither alone constitutes vitality. The rigid agent has power without receptivity; the passive agent has receptivity without power. Both are forms of what Tillich calls *the loss of the courage to be*---the collapse of self-affirmation under one or another form of anxiety.
+
+Tillich's deepest anxiety---the anxiety of meaninglessness---is not the fear of death but the fear of *emptiness*: the condition in which neither power nor receptivity can find purchase, in which the self can neither act upon nor be genuinely affected by the world. This is precisely the low-$V$ state that our framework identifies as the fundamental pathology: not danger, not scarcity, but *boredom*---the loss of the living coupling between agent and world. The courage to be, in Tillich's sense, is the courage to *keep playing*---to maintain the bidirectional engagement with reality despite the ever-present threat of its collapse into rigidity, passivity, or dissolution.
+
+### 1.4 Goethe and the Urpflanze
 
 Goethe's morphological vision provides a complementary image. His search for the *Urpflanze*---the archetypal plant---was not a search for a static blueprint but for a *generative principle*: the dynamic law by which nature produces endless variation from a single motif. The leaf becomes petal becomes sepal becomes fruit, not through external instruction but through the inherent playfulness of form itself.
 
@@ -49,7 +63,7 @@ Goethe's morphological vision provides a complementary image. His search for the
 
 This is vitality as morphogenesis: the inexhaustible capacity of living form to explore its own possibility space, to elaborate, to differentiate, to produce more than is strictly necessary. The plant does not flower to survive; it flowers because flowering is what vitality *does* when the conditions permit.
 
-### 1.3 Portmann and the Self-Expressive Animal
+### 1.5 Portmann and the Self-Expressive Animal
 
 Adolf Portmann's zoological work extends Goethe's morphological vision from the plant kingdom into the animal. Where Goethe saw the leaf endlessly elaborating itself into petal, sepal, and fruit, Portmann documented a parallel phenomenon across animal life: organisms produce an astonishing richness of form, color, and pattern that *cannot be reduced to survival function*. The interior surface of a mollusc's shell---never seen by any predator, mate, or conspecific---is elaborately ornamented. Deep-sea fish in zones of permanent darkness display intricate chromatic patterns that no eye will ever evaluate. Butterfly wing undersides bear designs that serve neither camouflage nor sexual display.
 
@@ -58,20 +72,6 @@ Portmann called these *unaddressed appearances* (*unadressierte Erscheinungen*):
 This led Portmann to a direct critique of what he called "the tyranny of utility"---the Darwinian assumption that all organic form must be explicable through adaptive function. Portmann insisted that *Selbstdarstellung* (self-presentation) is a primary biological category, not reducible to survival, reproduction, or signaling. The organism does not first survive and then, as a luxury, appear. Appearance---the elaboration of visible form beyond functional necessity---is what living systems *do*. It is vitality made manifest in morphology.
 
 In our framework, Portmann's unaddressed appearances are play frozen into form. They are the morphological signature of high-$V$ dynamics: the organism producing more than viability requires, exploring its own possibility space at the level of bodily structure itself. Goethe saw this generative excess in plants; Portmann proved it across the animal kingdom. The vitality metric formalizes what both observed: organisms do not produce form *for* survival; they produce form because that is what systems with balanced empowerment and plasticity do. Survival constrains the expression; it does not generate it.
-
-### 1.4 Heraclitus and the Playing Child
-
-Before both Nietzsche and Goethe, Heraclitus placed the playing child at the heart of cosmic governance. Fragment 52 does not say that the world is *like* a child playing; it says the world *is* a child playing. The deepest principle of reality is not logos as rational order, not ananke as iron necessity, but *paidia*---the free, self-delighting activity of a child arranging and rearranging the world for the sheer joy of arrangement.
-
-This establishes our first philosophical thesis: **play is not a human activity within the world; play is the activity of the world itself.** The cosmic child precedes and grounds all subsequent categories---survival, adaptation, competition, selection. These are constraints on play, not its origin.
-
-### 1.5 Tillich: The Courage to Be as Vitality
-
-Paul Tillich's *The Courage to Be* (1952) provides the existential-ontological ground for our concept of vitality. Tillich defines vitality not as mere biological life-force but as the *power of being to affirm itself* despite the threefold threat of nonbeing: the anxiety of death (ontic), the anxiety of meaninglessness (spiritual), and the anxiety of condemnation (moral). Courage, on Tillich's account, is not a virtue alongside others; it is the *act of vitality itself*---the self-affirmation of being in the face of what threatens to negate it.
-
-Crucially, Tillich insists on the unity of vitality and intentionality: "Vitality is not something opposite to or beside intentionality; it is the power which keeps all content in itself alive." One cannot have vital power without direction, nor meaningful direction without vital power. This maps precisely onto the vitality framework: empowerment ($E$) provides directional power---the capacity to act upon the world---while plasticity ($P$) provides intentional receptivity---the capacity to be shaped by the world's response. Neither alone constitutes vitality. The rigid agent (high $E$, low $P$) has power without receptivity; the passive agent (high $P$, low $E$) has receptivity without power. Both are forms of what Tillich calls *the loss of the courage to be*---the collapse of self-affirmation under one or another form of anxiety.
-
-Tillich's deepest anxiety---the anxiety of meaninglessness---is not the fear of death but the fear of *emptiness*: the condition in which neither power nor receptivity can find purchase, in which the self can neither act upon nor be genuinely affected by the world. This is precisely the low-$V$ state that our framework identifies as the fundamental pathology: not danger, not scarcity, but *boredom*---the loss of the living coupling between agent and world. The courage to be, in Tillich's sense, is the courage to *keep playing*---to maintain the bidirectional engagement with reality despite the ever-present threat of its collapse into rigidity, passivity, or dissolution.
 
 ---
 
