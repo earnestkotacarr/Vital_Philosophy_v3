@@ -159,7 +159,7 @@ Colwyn Trevarthen's research on infant intersubjectivity provides the developmen
 
 Trevarthen's crucial insight: vitality dynamics are not *about* survival. They are not feeding behaviors, or attachment behaviors, or threat-responses. They are the infant's participation in what Trevarthen calls "the intrinsic motive formation"---the innate drive to engage with other minds through shared rhythmic play. The infant is not surviving; the infant is *playing*, and through play, building the intersubjective world.
 
-This gives us the developmental formula: **play is the regulation of vitality.** Vitality is the noun (the self-sustaining dynamical condition); play is the verb (the activity by which that condition is maintained, explored, and amplified). Or as we might put it: vitality is what you *are*; play is what you *do*.
+Trevarthen himself stated it with profound simplicity: **"Play is the regulation of vitality."** Vitality is the noun (the self-sustaining dynamical condition); play is the verb (the activity by which that condition is maintained, explored, and amplified). Or as we might put it: vitality is what you *are*; play is what you *do*.
 
 ### 4.2 Mears: Cosmic Confidence
 
