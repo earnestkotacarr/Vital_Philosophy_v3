@@ -156,15 +156,28 @@ Cosmic confidence is the subjective correlate of high vitality. An agent with hi
 
 When cosmic confidence is damaged---through trauma, neglect, or chronic helplessness---play collapses. The organism retreats into either rigidity (high $E$, low $P$: repetitive, stereotyped behavior) or passivity (high $P$, low $E$: dissociation, learned helplessness). Both are states of low vitality. Both are the *death of play*.
 
-### 4.3 Sutton-Smith: The Ambiguity of Play and the Critique of Piaget
+### 4.3 Piaget: Assimilation, Accommodation, and the Optimizing Equilibrium
 
-Brian Sutton-Smith's *The Ambiguity of Play* (1997) provides a critical corrective to the dominant instrumentalist view. Piaget treated play as the child's way of *assimilating* new experience into existing schemas---play as a tool of cognitive development, subordinate to the serious business of intellectual growth. On this view, play is valuable because it produces something beyond itself (knowledge, competence, adaptation).
+Jean Piaget's genetic epistemology provides the developmental-structural backbone for the play-vitality connection. Piaget identifies two fundamental processes by which the organism engages the world:
 
-Sutton-Smith's critique: this instrumentalizes play, reducing it to a means toward a survival-relevant end. It also fails to account for the sheer *diversity* of play---its cruelty, its absurdity, its repetitiveness, its apparent purposelessness. Not all play serves adaptation. Some play is dangerous. Some play is "dark." Some play appears to serve no function whatsoever.
+- **Assimilation**: the incorporation of experience into existing schemas---the organism *acts upon* the world through its current cognitive structures, imposing its patterns on reality.
+- **Accommodation**: the modification of schemas in response to recalcitrant experience---the organism is *shaped by* the world, adjusting its structures to fit what it encounters.
 
-Sutton-Smith proposes instead that play is fundamentally about *variability*: the generation of behavioral, cognitive, and affective variation that may or may not prove adaptive. Play is the organism's way of maintaining a *repertoire of possibilities*---keeping open the option space that selection might later exploit. This aligns precisely with our vitality framework: high-$V$ states are states of expanded repertoire, increased regime-reachability, and maintained exploratory capacity.
+These map directly onto the vitality framework's dual information flows: assimilation is the cognitive expression of empowerment ($E$)---the directed influence of agent upon world---while accommodation is the cognitive expression of plasticity ($P$)---the directed influence of world upon agent. Neither alone constitutes development. Pure assimilation without accommodation is fantasy---the organism that never adjusts to reality. Pure accommodation without assimilation is imitation---the organism that never acts from its own structure. Development requires both, in dynamic interplay.
 
-### 4.4 Lillard: The Developmental Psychology of Pretend Play
+Piaget's crucial concept is *equilibration*: the self-regulatory process by which assimilation and accommodation are brought into balance. But equilibration in Piaget is not mere homeostasis---not a return to a fixed set-point. It is what Piaget calls *optimizing equilibration* (*équilibration majorante*): the system does not merely balance its dual processes but *maximizes both simultaneously*, achieving progressively higher levels of structural complexity. Each equilibrium, once achieved, becomes the platform for a new disequilibrium at a higher level. The sensorimotor gives way to the preoperational, the preoperational to the concrete operational, the concrete to the formal---each stage a higher-order integration of assimilative and accommodative capacity.
+
+This is precisely the vitality ratchet expressed in cognitive-developmental terms. The harmonic mean $V = \frac{2EP}{E+P}$ rewards not merely balance but *high balance*---both $E$ and $P$ must be large for $V$ to be large. The system is simultaneously balancing and optimizing, seeking the state where its capacity to act upon the world (assimilation/empowerment) and its capacity to be shaped by the world (accommodation/plasticity) are both maximal and mutually sustaining. Piaget's invariant developmental sequence is the temporal signature of this optimization: each stage represents a higher-$V$ regime, a wider repertoire of both assimilative and accommodative structures operating in coordinated equilibrium.
+
+Where Piaget falls short---and where our framework extends his---is in his treatment of play itself. Piaget classified play as "pure assimilation": the child at play is exercising existing schemas without accommodative pressure, consolidating rather than developing. This makes play subordinate to the serious developmental business of equilibration. But this undersells play profoundly. Play is not merely assimilation; it is *the activity of equilibration itself*---the organism's self-directed exploration of the boundary between what it can assimilate and what demands accommodation. Play is where the organism voluntarily seeks the disequilibrium that drives the next equilibration. It is the engine of the optimizing process, not its byproduct.
+
+### 4.4 Sutton-Smith: The Ambiguity of Play
+
+Brian Sutton-Smith's *The Ambiguity of Play* (1997) provides a critical corrective to Piaget's instrumentalist treatment. If Piaget made play subordinate to equilibration---valuable only insofar as it consolidates schemas for future accommodation---Sutton-Smith insists on the irreducible *diversity* of play that resists any single functional explanation. Not all play serves adaptation. Some play is dangerous. Some play is "dark." Some play is cruel, absurd, repetitive, or apparently purposeless.
+
+Sutton-Smith proposes instead that play is fundamentally about *variability*: the generation of behavioral, cognitive, and affective variation that may or may not prove adaptive. Play is the organism's way of maintaining a *repertoire of possibilities*---keeping open the option space that selection might later exploit. This aligns precisely with our vitality framework: high-$V$ states are states of expanded repertoire, increased regime-reachability, and maintained exploratory capacity. Where Piaget saw play as consolidation of the known, Sutton-Smith sees it as generation of the possible---and our framework unifies both: play is the balanced, optimizing dynamics by which the organism both consolidates its coupling with the world and expands it.
+
+### 4.5 Lillard: The Developmental Psychology of Pretend Play
 
 Angeline Lillard's research on pretend play illuminates the cognitive dimension of the play-vitality connection. Pretend play---acting "as if" the banana is a telephone, the box is a spaceship---requires the capacity to hold two representations simultaneously: the real and the pretend. This is not a trivial cognitive feat; it is the foundation of all symbolic thought.
 
@@ -172,7 +185,7 @@ Lillard demonstrates that pretend play is *not* merely a byproduct of developing
 
 In vitality terms: pretend play is the semantic/operational closure described in our formal framework---the point at which the system can "act through abstractions that actually feed back into the substrate/world." The child who pretends the stick is a sword is operating through an abstraction (sword-ness) that genuinely alters the child's sensorimotor engagement with the world. This is the hierarchy step from play to vitality: play becomes self-interpreting and self-tunable.
 
-### 4.5 Peterson: Play as Voluntary Exploration of the Unknown
+### 4.6 Peterson: Play as Voluntary Exploration of the Unknown
 
 Jordan Peterson's treatment of play emphasizes its relationship to the unknown and to the development of courage. Play, on this account, is the *voluntary* confrontation with uncertainty---the willingness to enter situations whose outcomes are not predetermined, where failure is possible and the rules may change.
 
@@ -180,7 +193,7 @@ This gives play a moral dimension: to play is to *practice being brave*. The chi
 
 In the vitality framework, this corresponds to the "zone of proximal development" that emerges naturally from the vitality landscape: states on the boundary of current competence have moderate vitality (neither boringly mastered nor impossibly novel). The play-drive is what carries the organism *toward* this boundary---the edge of chaos where learning is fastest and engagement is deepest.
 
-### 4.6 Burghardt: The Genesis of Animal Play
+### 4.7 Burghardt: The Genesis of Animal Play
 
 Gordon Burghardt's *The Genesis of Animal Play: Testing the Limits* (2005) provides the biological foundation that the philosophy of play requires. Burghardt identifies five criteria for recognizing play: the behavior is (1) not fully functional in the context performed, (2) spontaneous, voluntary, and pleasurable, (3) structurally or temporally exaggerated, incomplete, or modified compared to its "serious" counterpart, (4) repeated but not rigidly stereotyped, and (5) initiated under relaxed conditions---when the organism is adequately fed, healthy, and free from stress. This fifth criterion is decisive: play is what organisms do when survival pressure is *lifted*.
 
@@ -188,7 +201,7 @@ Burghardt's most radical contribution is demonstrating that play is not confined
 
 In vitality terms, Burghardt's five criteria map directly onto high-$V$ dynamics: behavior that is non-functional (not exploiting a known reward gradient), voluntary (internally generated, not externally coerced), variable (maintaining plasticity against crystallization), repeated (the ratchet of empowerment begets empowerment), and relaxed (viability constraints satisfied, freeing the system for exploration). The cross-species universality of play, extending even to reptiles and invertebrates, suggests that play is not a late evolutionary addition but a *fundamental mode of viable systems*---the default dynamics of any agent with sufficient degrees of freedom and sufficient security of viability.
 
-### 4.7 Brown: Play, the Brain, and the Consequences of Its Absence
+### 4.8 Brown: Play, the Brain, and the Consequences of Its Absence
 
 Stuart Brown's *Play: How It Shapes the Brain, Opens the Imagination, and Invigorates the Soul* (2009) approaches play from the complementary angle of *deprivation*. As founder of the National Institute for Play, Brown studied what happens when play is absent---and the results are stark. Play-deprived individuals exhibit increased rigidity, diminished curiosity, chronic low-grade depression, and a progressive narrowing of behavioral repertoire. In the most extreme cases (Brown's study of homicidal young males in Texas), severe play deprivation in childhood correlated with an incapacity for flexible social engagement and empathic response.
 
