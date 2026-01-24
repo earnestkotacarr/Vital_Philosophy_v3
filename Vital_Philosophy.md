@@ -11,6 +11,19 @@ This paper develops a philosophy of play grounded in the concept of *vitality*--
 
 ---
 
+### A Note on the Core Duality
+
+Throughout this paper, vitality is characterized as the *balanced coupling* between an agent and its world. This coupling has two faces, which we introduce here in intuitive terms before their later formalization:
+
+- **Controllability** (the ability to *affect*): the degree to which the agent's actions make a difference in the world---the sense that "what I do matters," that I leave a mark, that my choices shape what happens next.
+- **Sensitivity** (the ability to *be affected*): the degree to which the world's structure shapes the agent's behavior---the sense that "the world gets through to me," that I am responsive, open, and genuinely influenced by what I encounter.
+
+A vital organism is one that is both highly controllable over its environment and highly sensitive to it. Neither alone suffices. Pure controllability without sensitivity is the rigid automaton---powerful but brittle, imposing its pattern on a world it cannot hear. Pure sensitivity without controllability is the helpless puppet---responsive but impotent, shaped by forces it cannot influence. Vitality is the dynamic equilibrium of both: the living, breathing coupling in which the agent affects and is affected, controls and is surprised, shapes and is shaped.
+
+These two capacities will later be formalized as *empowerment* (directed information from actions to observations) and *plasticity* (directed information from observations to actions). They map onto Schiller's Formtrieb and Stofftrieb, Piaget's assimilation and accommodation, and the everyday phenomenology of play: the felt sense of being both *in charge* and *in over your head*---potent and responsive at once.
+
+---
+
 ## I. The Cosmic Child
 
 > *"The world is a child playing, moving pieces in a game. Kingship belongs to the child."*
