@@ -190,6 +190,8 @@ Where Piaget falls short---and where our framework extends his---is in his treat
 
 Brian Sutton-Smith's *The Ambiguity of Play* (1997) provides a critical corrective to Piaget's instrumentalist treatment. If Piaget made play subordinate to equilibration---valuable only insofar as it consolidates schemas for future accommodation---Sutton-Smith insists on the irreducible *diversity* of play that resists any single functional explanation. Not all play serves adaptation. Some play is dangerous. Some play is "dark." Some play is cruel, absurd, repetitive, or apparently purposeless.
 
+The deeper issue, as Sutton-Smith argues, is epistemological: Piaget's implicit copyism—in which concepts are ultimately derived from accommodation to external reality—leaves play no constitutive role in thought. Following Cassirer, if concepts are not copies but *constructions* through symbolic activity, then play—as the generation of symbols that create new conceptual domains—becomes a positive illustration of the thinking process itself, not a distortion of it.
+
 Sutton-Smith proposes instead that play is fundamentally about *variability*: the generation of behavioral, cognitive, and affective variation that may or may not prove adaptive. Play is the organism's way of maintaining a *repertoire of possibilities*---keeping open the option space that selection might later exploit. This aligns precisely with our vitality framework: high-$V$ states are states of expanded repertoire, increased regime-reachability, and maintained exploratory capacity. Where Piaget saw play as consolidation of the known, Sutton-Smith sees it as generation of the possible---and our framework unifies both: play is the balanced, optimizing dynamics by which the organism both consolidates its coupling with the world and expands it. Counterintuitive as it sounds, play is the father of mastery---not its opposite.
 
 ### 4.5 Lillard: The Developmental Psychology of Pretend Play
@@ -448,7 +450,9 @@ The answer to this question is not found in the persistence of the organism, but
 - Trevarthen, C. & Delafield-Butt, J. (2013). Biology of shared experience and language development. In M. Legerstee et al. (Eds.), *The Infant Mind*.
 - Mears, C.E. (1978). Play and the development of cosmic confidence. *Developmental Psychology*, 14(4), 371-378.
 - Schmid, H. (2014). *The Play Drive and the Cosmic Child*.
+- Sutton-Smith, B. (1966). Piaget on play: A critique. *Psychological Review*, 73(1), 104-110.
 - Sutton-Smith, B. (1997). *The Ambiguity of Play*. Harvard University Press.
+- Cassirer, E. (1953). *The Philosophy of Symbolic Forms*. Yale University Press.
 - Lillard, A.S. (2017). Why do the children (pretend) play? *Trends in Cognitive Sciences*, 21(11), 826-834.
 - Peterson, J.B. (1999). *Maps of Meaning: The Architecture of Belief*. Routledge.
 - Burghardt, G.M. (2005). *The Genesis of Animal Play: Testing the Limits*. MIT Press.
