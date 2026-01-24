@@ -1,4 +1,4 @@
-# Play as the Mother of All Values: A Philosophy of Vitality
+# Play as the Mother of All Values: The Philosophy of Vitality
 
 **Earnest Carr**
 **January 2026**
