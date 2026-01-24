@@ -141,7 +141,7 @@ The anthropological image of *Homo Economicus*---rational, self-interested, util
 | **Social bond** | Contract (mutual advantage) | Ritual (shared play) |
 | **Failure mode** | Inefficiency | Boredom (loss of vitality) |
 
-The survival-centric narrative is *Homo Economicus* projected backward onto biology: organisms are utility-maximizers, genes are replicators optimizing fitness, and play is "adaptive behavior in disguise." The vitality perspective reverses this: organisms are players, genes are pattern-generators, and survival is "what happens when play doesn't get you killed."
+The survival-centric narrative is *Homo Economicus* projected backward onto biology---and this is far from mere analogy: Darwin's mechanism of natural selection was directly inspired by Malthus's political economy of scarcity, and "survival of the fittest" was Spencer's phrase, imported from economic competition into biology. The intellectual traffic between political economy and evolutionary theory has always run in both directions, each lending the other the appearance of natural law. The result: organisms are utility-maximizers, genes are replicators optimizing fitness, and play is "adaptive behavior in disguise." The vitality perspective reverses this: organisms are players, genes are pattern-generators, and survival is "what happens when play doesn't get you killed."
 
 ### 3.3 Ritual as Structured Play
 
