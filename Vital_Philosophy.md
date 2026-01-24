@@ -36,11 +36,29 @@ Goethe's morphological vision provides a complementary image. His search for the
 
 This is vitality as morphogenesis: the inexhaustible capacity of living form to explore its own possibility space, to elaborate, to differentiate, to produce more than is strictly necessary. The plant does not flower to survive; it flowers because flowering is what vitality *does* when the conditions permit.
 
-### 1.3 Heraclitus and the Playing Child
+### 1.3 Portmann and the Self-Expressive Animal
+
+Adolf Portmann's zoological work extends Goethe's morphological vision from the plant kingdom into the animal. Where Goethe saw the leaf endlessly elaborating itself into petal, sepal, and fruit, Portmann documented a parallel phenomenon across animal life: organisms produce an astonishing richness of form, color, and pattern that *cannot be reduced to survival function*. The interior surface of a mollusc's shell---never seen by any predator, mate, or conspecific---is elaborately ornamented. Deep-sea fish in zones of permanent darkness display intricate chromatic patterns that no eye will ever evaluate. Butterfly wing undersides bear designs that serve neither camouflage nor sexual display.
+
+Portmann called these *unaddressed appearances* (*unadressierte Erscheinungen*): self-presentation without a functional receiver. They are not signals; they are not adaptations; they are not spandrels awaiting explanation. They are the organism *expressing itself*---producing more form than survival demands, elaborating its own appearance for no reason beyond the apparent necessity of self-presentation itself.
+
+This led Portmann to a direct critique of what he called "the tyranny of utility"---the Darwinian assumption that all organic form must be explicable through adaptive function. Portmann insisted that *Selbstdarstellung* (self-presentation) is a primary biological category, not reducible to survival, reproduction, or signaling. The organism does not first survive and then, as a luxury, appear. Appearance---the elaboration of visible form beyond functional necessity---is what living systems *do*. It is vitality made manifest in morphology.
+
+In our framework, Portmann's unaddressed appearances are play frozen into form. They are the morphological signature of high-$V$ dynamics: the organism producing more than viability requires, exploring its own possibility space at the level of bodily structure itself. Goethe saw this generative excess in plants; Portmann proved it across the animal kingdom. The vitality metric formalizes what both observed: organisms do not produce form *for* survival; they produce form because that is what systems with balanced empowerment and plasticity do. Survival constrains the expression; it does not generate it.
+
+### 1.4 Heraclitus and the Playing Child
 
 Before both Nietzsche and Goethe, Heraclitus placed the playing child at the heart of cosmic governance. Fragment 52 does not say that the world is *like* a child playing; it says the world *is* a child playing. The deepest principle of reality is not logos as rational order, not ananke as iron necessity, but *paidia*---the free, self-delighting activity of a child arranging and rearranging the world for the sheer joy of arrangement.
 
 This establishes our first philosophical thesis: **play is not a human activity within the world; play is the activity of the world itself.** The cosmic child precedes and grounds all subsequent categories---survival, adaptation, competition, selection. These are constraints on play, not its origin.
+
+### 1.5 Tillich: The Courage to Be as Vitality
+
+Paul Tillich's *The Courage to Be* (1952) provides the existential-ontological ground for our concept of vitality. Tillich defines vitality not as mere biological life-force but as the *power of being to affirm itself* despite the threefold threat of nonbeing: the anxiety of death (ontic), the anxiety of meaninglessness (spiritual), and the anxiety of condemnation (moral). Courage, on Tillich's account, is not a virtue alongside others; it is the *act of vitality itself*---the self-affirmation of being in the face of what threatens to negate it.
+
+Crucially, Tillich insists on the unity of vitality and intentionality: "Vitality is not something opposite to or beside intentionality; it is the power which keeps all content in itself alive." One cannot have vital power without direction, nor meaningful direction without vital power. This maps precisely onto the vitality framework: empowerment ($E$) provides directional power---the capacity to act upon the world---while plasticity ($P$) provides intentional receptivity---the capacity to be shaped by the world's response. Neither alone constitutes vitality. The rigid agent (high $E$, low $P$) has power without receptivity; the passive agent (high $P$, low $E$) has receptivity without power. Both are forms of what Tillich calls *the loss of the courage to be*---the collapse of self-affirmation under one or another form of anxiety.
+
+Tillich's deepest anxiety---the anxiety of meaninglessness---is not the fear of death but the fear of *emptiness*: the condition in which neither power nor receptivity can find purchase, in which the self can neither act upon nor be genuinely affected by the world. This is precisely the low-$V$ state that our framework identifies as the fundamental pathology: not danger, not scarcity, but *boredom*---the loss of the living coupling between agent and world. The courage to be, in Tillich's sense, is the courage to *keep playing*---to maintain the bidirectional engagement with reality despite the ever-present threat of its collapse into rigidity, passivity, or dissolution.
 
 ---
 
@@ -358,6 +376,8 @@ The answer to this question is not found in the persistence of the organism, but
 - Schiller, F. (1795). *Letters on the Aesthetic Education of Man*. Trans. E. Wilkinson & L.A. Willoughby.
 - Goethe, J.W. (1790). *The Metamorphosis of Plants*.
 - Huizinga, J. (1938). *Homo Ludens: A Study of the Play-Element in Culture*.
+- Portmann, A. (1967). *Animal Forms and Patterns: A Study of the Appearance of Animals*. Schocken Books.
+- Tillich, P. (1952). *The Courage to Be*. Yale University Press.
 - Heraclitus. Fragments. Trans. C.H. Kahn.
 
 ### Psychology of Play
