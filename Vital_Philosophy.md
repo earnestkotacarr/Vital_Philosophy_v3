@@ -323,17 +323,18 @@ The step from play to vitality requires two forms of closure:
 
 **Semantic/operational closure (symbolic abstraction):** The system can act through abstractions that feed back into the substrate. It does not merely *label* what happens; it *operates through* symbols that alter its own dynamics. This is the play-to-vitality hierarchy step: play becomes self-interpreting and self-tunable.
 
-### 6.4 The Ratchet: Empowerment Begets Empowerment
+### 6.4 The Ratchet: Vitality Begets Vitality
 
-A core finding from our empirical work is the *vitality ratchet*: once a threshold of vitality is crossed, the system enters a positive feedback loop in which:
+A core finding from our empirical work is the *vitality ratchet*: once a threshold of vitality is crossed, the system enters a self-amplifying regime in which each capacity seeds the other. The ratchet is not merely "empowerment begets empowerment"---it is richer and more reciprocal than that:
 
-1. Better control → discovery of better-controlled states
-2. Higher empowerment → preferential re-visitation of high-$E$ regions
-3. More practice → improved control
-4. Improved control → discovery of new controllable states
-5. Repeat: irreversible accumulation of increasing vitality
+- **Plasticity begets empowerment**: being sensitive to the environment---open to its structure, responsive to its contingencies---reveals regularities that can be *exploited*. The infant who attends to the falling toy discovers gravity; the discovery becomes a controllable resource. Sensitivity opens the door to control.
+- **Empowerment begets plasticity**: gaining control over a domain opens the agent to *new sensitivities* within it. The child who masters walking can now attend to terrain features that were previously irrelevant. Control opens the door to sensitivity.
+- **Empowerment begets empowerment**: control in one regime enables the discovery of adjacent controllable regimes. Each motor milestone is a platform for the next.
+- **Plasticity begets plasticity**: sensitivity to one domain of structure tunes the agent to detect *analogous* structure elsewhere. Learning to listen breeds the capacity to listen further.
 
-This ratchet is the formal correlate of developmental progress in infants. Each motor milestone enables the next (Thelen & Smith, 1994). Each play achievement opens new play possibilities. Vitality, once bootstrapped, tends to increase---not because an external optimizer drives it upward, but because the dynamics themselves are self-amplifying.
+But the ratchet is not merely generative---it is also *self-regulating*. Empowerment constrains plasticity: the agent's growing control provides the stable platform from which sensitivity can safely operate (without control, openness is overwhelm). Plasticity constrains empowerment: the agent's responsiveness prevents control from rigidifying into repetition (without sensitivity, power is compulsion). Each holds within it the seeds of the other, and each holds within it the capacity to modulate, restrain, and balance the other. *This is vitality*: not empowerment alone, not plasticity alone, not even their sum, but their mutual generativity and mutual regulation---the dynamic in which each capacity both produces and constrains the other.
+
+The general ratchet, then, is that *vitality begets vitality*. The system that achieves balanced, high-$V$ engagement with its world tends to discover states of *even higher* $V$---not because an external optimizer drives it upward, but because the dynamics themselves are self-amplifying in both directions simultaneously. Each play achievement opens new play possibilities. Each motor milestone enables the next (Thelen & Smith, 1994). Vitality, once bootstrapped, tends irreversibly upward---the developmental signature of a system whose twin capacities feed and regulate each other in open-ended ascent.
 
 ### 6.5 Viability as Constraint, Not Ground
 
