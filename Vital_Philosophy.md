@@ -165,6 +165,8 @@ This gives us the developmental formula: **play is the regulation of vitality.**
 
 Mears' concept of *cosmic confidence* names the felt sense that precedes and enables all specific competence. Before the infant can do anything in particular, it possesses a generalized orientation of *"I can"*---a confidence in its own capacity to affect and be affected by the world. This is not learned through specific successes; it is the *background condition* for any specific learning to occur.
 
+Mears' experimental work on *peragration*---self-motion play (jumping, leaping, swinging, rolling)---demonstrates that this primary play form precedes social play both temporally and functionally, and that when play apparatus is removed, peragration does not diminish but *increases*, the organism finding new ways to play with whatever remains. Against Piaget's claim that behavior becomes play only after mastery, Mears shows that play precedes and *produces* mastery: the infant enjoys rocking before it can rock itself, and the monkey who obsessively climbs the wall until it reaches the bar is building competence *through* play, not playing *after* competence. Cosmic confidence is the cumulative product of this process---the felt sense of physical and agentive competence that enables social role readiness.
+
 Cosmic confidence is the subjective correlate of high vitality. An agent with high $V$ (balanced empowerment and plasticity) experiences itself as both potent and responsive---as mattering to the world and being able to be surprised by it. This is precisely the phenomenology of play: the felt sense of being *in the game*, of being a genuine participant rather than a passive observer or a rigid automaton.
 
 When cosmic confidence is damaged---through trauma, neglect, or chronic helplessness---play collapses. The organism retreats into either rigidity (high $E$, low $P$: repetitive, stereotyped behavior) or passivity (high $P$, low $E$: dissociation, learned helplessness). Both are states of low vitality. Both are the *death of play*.
@@ -444,7 +446,7 @@ The answer to this question is not found in the persistence of the organism, but
 ### Psychology of Play
 - Trevarthen, C. (1999). Musicality and the intrinsic motive pulse. *Musicae Scientiae*, Special Issue, 155-215.
 - Trevarthen, C. & Delafield-Butt, J. (2013). Biology of shared experience and language development. In M. Legerstee et al. (Eds.), *The Infant Mind*.
-- Mears, C. (2005). *Cosmic Confidence: Play and Development*.
+- Mears, C.E. (1978). Play and the development of cosmic confidence. *Developmental Psychology*, 14(4), 371-378.
 - Schmid, H. (2014). *The Play Drive and the Cosmic Child*.
 - Sutton-Smith, B. (1997). *The Ambiguity of Play*. Harvard University Press.
 - Lillard, A.S. (2017). Why do the children (pretend) play? *Trends in Cognitive Sciences*, 21(11), 826-834.
