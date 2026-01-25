@@ -453,7 +453,7 @@ Our own work extends this to a full vitality framework: agents maximizing $V = \
 
 Play is often dismissed as irrational---the opposite of logic, the suspension of reason, the domain of the merely fanciful. But this dismissal mistakes a symptom for the cause. Play is not irrational; it is *proto-rational*---the generative substrate from which both rationality and its apparent opposite emerge.
 
-The key is the dual structure. Play, as we have characterized it, operates through two opposing poles: empowerment and plasticity, control and sensitivity, form and flux. This is not a defect or a tension to be resolved; it is the *minimal condition for generativity*. You need two opposing regimes to get any system going.
+The key is the dual structure. Play, as we have characterized it, operates through two opposing poles: empowerment and plasticity, control and sensitivity, form and flux. This is not a defect or a tension to be resolved; it is the *minimal condition for generativity*. Spencer-Brown's *Laws of Form* begins with the injunction: "Draw a distinction." Before logic, before arithmetic, before any formal system, there must be a mark that separates this from that, inside from outside, one from zero. The distinction is the primitive act; everything else follows. Play, with its irreducible duality, is the drawing of that distinction in living form.
 
 Turing understood this twice over. In his work on morphogenesis, Turing showed that reaction-diffusion systems---two chemicals, one activating, one inhibiting, in dynamic opposition---spontaneously generate the spots, stripes, and whorls that adorn living form. The patterns that decorate the animal kingdom are not painted on by an external designer; they emerge from the interplay of two opposing processes. Duality generates structure.
 
@@ -592,6 +592,9 @@ Consider the lilies.
 
 ### Evolutionary Biology
 - Wagner, A. (2014). *Arrival of the Fittest: Solving Evolution's Greatest Puzzle*. Current/Penguin.
+
+### Logic and Formal Systems
+- Spencer-Brown, G. (1969). *Laws of Form*. Allen & Unwin.
 
 ### Information Theory and Vitality
 - Ashby, W.R. (1952). *Design for a Brain: The Origin of Adaptive Behaviour*. Chapman & Hall.
