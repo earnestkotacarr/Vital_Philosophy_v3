@@ -346,6 +346,8 @@ But the survival story has systematic blind spots:
 
 **The post-need puzzle**: In affluent societies where basic survival needs are met, humans do not simply rest. They play---they create art, pursue sports, build elaborate fictional worlds, invent games with arbitrary rules. If survival were the fundamental drive, need-satisfaction should produce contentment. Instead, it produces *boredom*---the loss of vitality that drives the organism to seek new forms of play.
 
+**The arrival problem**: As Hugo de Vries observed, natural selection may explain the *survival* of the fittest, but it cannot explain the *arrival* of the fittest. Andreas Wagner's work on genotype networks makes this point with formal precision: selection is conservative---it preserves what works---but it does not generate the novelty on which it acts. Organisms possess an inherent capacity for innovation that precedes and exceeds the selective filter. Wagner shows that biological systems are robust enough to explore vast possibility spaces, discovering new forms in the neighborhood of viable solutions. This generative capacity is not a product of survival pressure; it is the substrate on which survival pressure operates. The arrival precedes the survival.
+
 ### 5.4 The Inversion Thesis
 
 We propose the following inversion:
@@ -572,6 +574,9 @@ Consider the lilies.
 - Thelen, E. & Smith, L.B. (1994). *A Dynamic Systems Approach to the Development of Cognition and Action*. MIT Press.
 - Gibson, J.J. (1979). *The Ecological Approach to Visual Perception*. Houghton Mifflin.
 - Maslow, A.H. (1943). A theory of human motivation. *Psychological Review*, 50(4), 370-396.
+
+### Evolutionary Biology
+- Wagner, A. (2014). *Arrival of the Fittest: Solving Evolution's Greatest Puzzle*. Current/Penguin.
 
 ### Information Theory and Vitality
 - Ashby, W.R. (1952). *Design for a Brain: The Origin of Adaptive Behaviour*. Chapman & Hall.
