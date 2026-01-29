@@ -168,3 +168,17 @@ Started: 2026-01-29
 - **Epistemological vs ontological**: The developmental ladder is an epistemological artifact (order of appearance), not ontological structure (order of being)
 - **Post-scarcity reframing**: The post-need world doesn't create play's primacy—it removes the viability-noise obscuring it
 - Added ~400 words of new content expanding the section from 3 paragraphs to 5
+
+### Iteration 14 - 2026-01-29 23:45:00
+**Task Completed**: 14
+**Summary**: Added missing bibliography entries to complete the reference section. New citations added:
+- **Nave, K. (2025)**: *A Drive to Survive: The Free Energy Principle and the Meaning of Life* - cited in Section 5.2 critique
+- **Kauffman, S.A. (1993, 1995)**: *The Origins of Order* and *At Home in the Universe* - referenced in Nave discussion
+- **Rosen, R. (1991)**: *Life Itself* - closure to efficient causation, cited in Nave synthesis
+- **Thompson, E. (2007)**: *Mind in Life* - enactivism tradition, cited in Nave synthesis
+- **Montévil, M. & Mossio, M. (2015)**: Biological organisation as closure of constraints - organizational account
+- **Moreno, A. & Mossio, M. (2015)**: *Biological Autonomy* - organizational account
+- **Turing, A.M. (1952)**: The chemical basis of morphogenesis - Turing patterns referenced throughout
+- **Piaget, J. (1951)**: *Play, Dreams and Imitation in Childhood* - key play work referenced in closures discussion
+- **Piaget, J. (1977)**: *The Development of Thought* - equilibration/reflective abstraction
+- Total: 11 new bibliography entries added to complete the reference section
