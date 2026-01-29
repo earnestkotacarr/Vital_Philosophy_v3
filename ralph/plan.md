@@ -6,7 +6,7 @@
 | 1 | Update Core Duality Note (lines ~30-42): Add dynamic oscillation concept, Turing-pattern preview, "most vital being" formulation | true |
 | 2 | Break up long abstract sentence into 2-3 sentences: (1) philosophical lineage, (2) psychological turn, (3) formal treatment | true |
 | 3 | Update Section 6.2 Vitality Metric: Add dynamic formulation after harmonic mean - E/P oscillate, Turing patterns, different play signatures | true |
-| 4 | Update Section 6.4 Ratchet: Add oscillation dynamics - expanding spiral not ladder, hedonic treadmill reframing | false |
+| 4 | Update Section 6.4 Ratchet: Add oscillation dynamics - expanding spiral not ladder, hedonic treadmill reframing | true |
 | 5 | Add "Play IS the logos" to Section 6.7: Connect back to Heraclitus, two senses of logos (temporal and formal) | false |
 | 6 | Add "Vitality as Felt Signal" to Section 5.6: Organisms regulate for vitality not viability, felt signal, care ethics connection | false |
 | 7 | Add "Arc of Life as Half-Oscillation" to Section 5.7: Lifespan as half-flux, sexual differentiation as pole emphasis, union as completion | false |

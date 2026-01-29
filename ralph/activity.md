@@ -33,3 +33,15 @@ Started: 2026-01-29
 - Added mathematical extension with time-varying formulation including oscillatory coherence term: $\tilde{V}_T = \frac{1}{T} \int_0^T V(t) dt + \gamma \cdot \text{Coh}(E, P)_T$
 - Connected temporal signature to felt aliveness: vitality is process/trajectory, not state/position
 - Echoed "most vital being" formulation from Core Duality Note
+
+### Iteration 4 - 2026-01-29 18:45:00
+**Task Completed**: 4
+**Summary**: Added oscillation dynamics content to Section 6.4 (The Ratchet). Key additions:
+- New paragraph "The Ratchet as Expanding Spiral" after the general ratchet discussion
+- Reframed ratchet not as climbing a ladder but as expanding a spiral outward
+- Each ratchet click enlarges the amplitude and domain of E-P oscillation
+- Walking infant example: oscillation expands into new dimensions (stairs, slopes, social spaces)
+- Hedonic treadmill reframing: adaptation IS the ratchet mechanism, not a problem
+- "Return to baseline" is actually arrival at a new baseline with expanded oscillatory capacity
+- Dissatisfaction after achievement = vital impulse pressing toward next amplitude expansion
+- Vitality is not a summit to reach but a rhythm to deepen and widen - ever-expanding oscillation
