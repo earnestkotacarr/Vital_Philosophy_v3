@@ -17,5 +17,5 @@
 | 12 | Add penguin ending to Conclusion: Herzog's penguin, not nihilism but transcendence, "Consider that penguin" | true |
 | 13 | Correct Maslow section 5.5: Change "inversion" language to "correction/revelation", higher needs always primary | true |
 | 14 | Add bibliography: Create thebibliography section with all referenced works (see RALPH_PLAN.md for full list) | true |
-| 15 | Replace "hand-wavy" with "vague" or similar rigorous term | false |
+| 15 | Replace "hand-wavy" with "vague" or similar rigorous term | true |
 | 16 | Final sync: Update Vital_Philosophy.md to match the completed .tex file | false |
