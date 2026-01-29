@@ -58,3 +58,17 @@ Started: 2026-01-29
 - Heraclitus intuition validated: world IS child playing, this play IS rational structure of reality
 - Closed circle opened in Section 1.1: play doesn't replace logos, play IS logos
 - Preserved productive duality theme: play/seriousness opposition parallels plasticity/empowerment opposition
+
+### Iteration 6 - 2026-01-29 19:45:00
+**Task Completed**: 6
+**Summary**: Added "Vitality as Felt Signal for Viability" to Section 5.6 (Survival within Play). Key additions:
+- New paragraph titled "Vitality as the Felt Signal for Viability" inserted after the risk discussion
+- Core insight: organisms don't consciously regulate for viability—they regulate for vitality
+- Injuries to viability are experienced as drops in vitality (fatigue, pain, malaise, anxiety, depression)
+- Viability is the distal constraint; vitality is the proximate signal
+- Reframed self-care as learning to read the vitality signal and respond skillfully
+- Connected to care ethics: caring for another means attending to their vitality signal, not just their biological state
+- Care for the dying is about tending vitality, making remaining time feel alive
+- Explained how addiction, junk food, depression show the signal can decouple from its distal referent
+- Reframed health/pathology goal: restore both viability AND the vitality signal, ideally realigning them
+- Three substantial paragraphs totaling ~450 words of new content

@@ -8,7 +8,7 @@
 | 3 | Update Section 6.2 Vitality Metric: Add dynamic formulation after harmonic mean - E/P oscillate, Turing patterns, different play signatures | true |
 | 4 | Update Section 6.4 Ratchet: Add oscillation dynamics - expanding spiral not ladder, hedonic treadmill reframing | true |
 | 5 | Add "Play IS the logos" to Section 6.7: Connect back to Heraclitus, two senses of logos (temporal and formal) | true |
-| 6 | Add "Vitality as Felt Signal" to Section 5.6: Organisms regulate for vitality not viability, felt signal, care ethics connection | false |
+| 6 | Add "Vitality as Felt Signal" to Section 5.6: Organisms regulate for vitality not viability, felt signal, care ethics connection | true |
 | 7 | Add "Arc of Life as Half-Oscillation" to Section 5.7: Lifespan as half-flux, sexual differentiation as pole emphasis, union as completion | false |
 | 8 | Expand Section 6.3 Two Closures: Add play-vitality bridge, Piaget's interiorization, two capacities needed | false |
 | 9 | Add NEW Section 7.5 "Education for Play": Major addition - prescription for post-need world, tools/rituals/skills, atrophy argument, knowledge vs understanding, modalities of play | false |
