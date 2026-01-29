@@ -4,7 +4,7 @@
 |------|-------------|----------|
 | 0 | Create Vital_Philosophy_v3.1.tex by copying from Vital_Philosophy.tex | true |
 | 1 | Update Core Duality Note (lines ~30-42): Add dynamic oscillation concept, Turing-pattern preview, "most vital being" formulation | true |
-| 2 | Break up long abstract sentence into 2-3 sentences: (1) philosophical lineage, (2) psychological turn, (3) formal treatment | false |
+| 2 | Break up long abstract sentence into 2-3 sentences: (1) philosophical lineage, (2) psychological turn, (3) formal treatment | true |
 | 3 | Update Section 6.2 Vitality Metric: Add dynamic formulation after harmonic mean - E/P oscillate, Turing patterns, different play signatures | false |
 | 4 | Update Section 6.4 Ratchet: Add oscillation dynamics - expanding spiral not ladder, hedonic treadmill reframing | false |
 | 5 | Add "Play IS the logos" to Section 6.7: Connect back to Heraclitus, two senses of logos (temporal and formal) | false |
