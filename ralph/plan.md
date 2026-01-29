@@ -15,7 +15,7 @@
 | 10 | Add Nave critique to Section 5.2: Engage with "A Drive to Survive" (2025), critique as meta-regulation, set point problem, play as generator of goals | true |
 | 11 | Add rhythm content to Section 4.1 Trevarthen: Vital dynamics, rhythm as key concept, boxing example, dance paradigm | true |
 | 12 | Add penguin ending to Conclusion: Herzog's penguin, not nihilism but transcendence, "Consider that penguin" | true |
-| 13 | Correct Maslow section 5.5: Change "inversion" language to "correction/revelation", higher needs always primary | false |
+| 13 | Correct Maslow section 5.5: Change "inversion" language to "correction/revelation", higher needs always primary | true |
 | 14 | Add bibliography: Create thebibliography section with all referenced works (see RALPH_PLAN.md for full list) | false |
 | 15 | Replace "hand-wavy" with "vague" or similar rigorous term | false |
 | 16 | Final sync: Update Vital_Philosophy.md to match the completed .tex file | false |

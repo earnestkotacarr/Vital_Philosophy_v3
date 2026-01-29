@@ -155,3 +155,16 @@ Started: 2026-01-29
 - Closing line: "Consider the lilies. Consider that penguin."
 - Added Herzog (2007) documentary citation to bibliography
 - Five substantial paragraphs totaling ~500 words of new content
+
+### Iteration 13 - 2026-01-29 23:15:00
+**Task Completed**: 13
+**Summary**: Corrected Maslow section (5.5) - changed "inversion" language to "correction/revelation". Key changes:
+- Renamed subsection from "Maslow Reframed" to "Maslow Corrected"
+- **Core correction**: Higher needs are not "activated" when lower needs are met—they are "revealed." They were always present, always primary, always acting
+- **Ontological primacy**: Play, creativity, self-actualization are always already there; viability constraints merely occlude/mask them
+- **Hunger metaphor**: The hungry person is not devoid of creative impulse; that impulse is simply drowned out by the survival alarm
+- **"Freed" reinterpreted**: When freed from viability constraints, higher needs become "visible" not "enabled"
+- **Maslow's error**: Got the phenomenology right but the ontology wrong; documented how needs become visible, not their order of being
+- **Epistemological vs ontological**: The developmental ladder is an epistemological artifact (order of appearance), not ontological structure (order of being)
+- **Post-scarcity reframing**: The post-need world doesn't create play's primacy—it removes the viability-noise obscuring it
+- Added ~400 words of new content expanding the section from 3 paragraphs to 5
