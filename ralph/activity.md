@@ -115,3 +115,17 @@ Started: 2026-01-29
 - **From Crude to Refined Play**: Crude play = extreme stimulation; refined play = subtle engagement that serves both vitality and viability sustainably
 - **Play IS Health**: Play is not optional for health; play IS health. Modern pathologies are failures of play capacity at root
 - Major section totaling ~1500 words of new content
+
+### Iteration 10 - 2026-01-29 21:45:00
+**Task Completed**: 10
+**Summary**: Added Nave critique and set-point problem to Section 5.2 (The Formal Survival Story). Key additions:
+- **"The Sophistication of Nave's Account"**: Engaged with Kathryn Nave's *A Drive to Survive* (2025), acknowledging her synthesis of Rosen, Maturana & Varela, Kauffman, Montévil/Mossio/Moreno, and Thompson
+- Recognized what Nave gets right: FEP trivially true, organisms actively construct regulatory infrastructure, constraint closure as genuine achievement
+- **"The Meta-Regulation Problem"**: Critiqued as "turtles all the way down"—higher-order set-point is still a set-point; meta-regulation pushes the question up one level without answering it
+- Highlighted that Nave describes *how* organisms persist but never asks *what for*—missing the autotelic ground
+- **"The Set-Point Problem and Play as Generator of Goals"**: Where do set-points come from? Regress terminates either arbitrarily or in autotelic ground
+- Play as the generator of goals, not one goal among others—organisms develop regulatory capacities to sustain and expand play, not the reverse
+- Constraint closure reframed as potentially downstream of play
+- "Excess viability" concept: increased vitality necessitates surplus regulatory capacity, which enables more expansive play
+- Causal arrow reversal: organisms survive in order to play, not play in order to survive
+- Four substantial paragraphs totaling ~850 words of new content
