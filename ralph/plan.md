@@ -10,7 +10,7 @@
 | 5 | Add "Play IS the logos" to Section 6.7: Connect back to Heraclitus, two senses of logos (temporal and formal) | true |
 | 6 | Add "Vitality as Felt Signal" to Section 5.6: Organisms regulate for vitality not viability, felt signal, care ethics connection | true |
 | 7 | Add "Arc of Life as Half-Oscillation" to Section 5.7: Lifespan as half-flux, sexual differentiation as pole emphasis, union as completion | true |
-| 8 | Expand Section 6.3 Two Closures: Add play-vitality bridge, Piaget's interiorization, two capacities needed | false |
+| 8 | Expand Section 6.3 Two Closures: Add play-vitality bridge, Piaget's interiorization, two capacities needed | true |
 | 9 | Add NEW Section 7.5 "Education for Play": Major addition - prescription for post-need world, tools/rituals/skills, atrophy argument, knowledge vs understanding, modalities of play | false |
 | 10 | Add Nave critique to Section 5.2: Engage with "A Drive to Survive" (2025), critique as meta-regulation, set point problem, play as generator of goals | false |
 | 11 | Add rhythm content to Section 4.1 Trevarthen: Vital dynamics, rhythm as key concept, boxing example, dance paradigm | false |
