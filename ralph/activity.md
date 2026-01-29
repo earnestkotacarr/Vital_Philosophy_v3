@@ -129,3 +129,16 @@ Started: 2026-01-29
 - "Excess viability" concept: increased vitality necessitates surplus regulatory capacity, which enables more expansive play
 - Causal arrow reversal: organisms survive in order to play, not play in order to survive
 - Four substantial paragraphs totaling ~850 words of new content
+
+### Iteration 11 - 2026-01-29 22:15:00
+**Task Completed**: 11
+**Summary**: Added rhythm content to Section 4.1 (Trevarthen: Vitality Dynamics and Communicative Musicality). Key additions:
+- New subsubsection titled "Rhythm as the Key to Vitality Dynamics" after main Trevarthen content
+- Core insight: vitality is not just intensity but a temporal pattern—rhythm, pulse, contour unfolding in time
+- Trevarthen's "communicative musicality" as capacity for shared rhythmic patterns meaningful because of (not despite) their temporal structure
+- **Sports as rhythmic play**: tennis as entrainment/disruption/re-establishment of temporal patterns; reading opponent's rhythm ($P$) while imposing one's own ($E$)
+- **Boxing example**: two rhythms in tension; "having someone's timing" = plasticity dominance; "controlling the pace" = empowerment dominance; knockout as one rhythm overwhelming the other
+- **Dance as paradigm**: lead and follow both require both $E$ and $P$; lead must be plastic to read follow's responsiveness; follow must be empowered to execute with expressive quality; magic of dance = two rhythms becoming one, shared oscillation neither could produce alone
+- **Connection to sex/attraction**: attraction as felt pull toward rhythmic completion; "chemistry" as recognition that another's rhythm complements ours; the erotic as intensive limit of the rhythmic
+- Forward reference to Section 5.7 on sex as intensive play
+- Six substantial paragraphs totaling ~650 words of new content
