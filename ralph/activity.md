@@ -72,3 +72,17 @@ Started: 2026-01-29
 - Explained how addiction, junk food, depression show the signal can decouple from its distal referent
 - Reframed health/pathology goal: restore both viability AND the vitality signal, ideally realigning them
 - Three substantial paragraphs totaling ~450 words of new content
+
+### Iteration 7 - 2026-01-29 20:15:00
+**Task Completed**: 7
+**Summary**: Added "Arc of Life as Half-Oscillation" to Section 5.7 (Sex as Intensive Play). Key additions:
+- New paragraph titled "The Arc of Life as Half-Oscillation" at the end of Section 5.7
+- Core insight: an individual life traces one half of a vital oscillation, emphasizing one pole (E or P)
+- Sexual differentiation as dynamical tuning: masculine trajectory emphasizes empowerment, feminine trajectory emphasizes plasticity
+- These are statistical tendencies with overlap, not rigid dichotomies
+- Union completes the oscillation: each partner provides what the other's trajectory de-emphasized
+- "Chemistry" of attraction as phenomenal signature of oscillatory complementarity
+- Explains why sexual union is intensely vital: momentary completion of an oscillation the individual cannot complete alone
+- Cultural framing: institutions that assist pole development serve vitality; those that rigidify or block union thwart it
+- Pathologies of gender (toxic masculinity, passive femininity) reframed as failures of oscillation
+- Six substantial paragraphs totaling ~550 words of new content
