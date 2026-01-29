@@ -103,3 +103,15 @@ Started: 2026-01-29
 - Connected to philosophy, mathematics, art as deeply playful—operating on symbolic structures that are themselves products of reflective abstraction
 - Logos emerging from play becomes material for further play—open-ended spiral of closure and opening
 - Five substantial paragraphs totaling ~700 words of new content
+
+### Iteration 9 - 2026-01-29 21:15:00
+**Task Completed**: 9
+**Summary**: Added NEW Section 7.5 "Education for Play" after Section 7.4 (The Post-Scarcity Horizon). Key additions:
+- **The Atrophy Argument**: Why we lack play capacity despite material abundance—millennia of survival pressure atrophied genuine play skills; we project survival logic onto play itself
+- **Knowledge vs Understanding**: Knowledge is automatable information; understanding is mind engaging with information = play in epistemic domain. Assimilation (E) and accommodation (P) ARE play. Education transmitting knowledge without understanding is survival-mode education
+- **Phenomenology of Engagement**: Flow states as high-vitality engagement; survival concerns disappear during genuine absorption
+- **Tools, Rituals, and Skill Sets**: Five-item list including recognizing vitality states, sustained attention without external reward, understanding E-P dynamics, recovery after trauma/burnout, taking play seriously
+- **Modalities of Play**: Five domains—physical, cognitive, linguistic, perceptual, social—each with its own pedagogical tradition
+- **From Crude to Refined Play**: Crude play = extreme stimulation; refined play = subtle engagement that serves both vitality and viability sustainably
+- **Play IS Health**: Play is not optional for health; play IS health. Modern pathologies are failures of play capacity at root
+- Major section totaling ~1500 words of new content
